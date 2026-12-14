@@ -1,0 +1,57 @@
+{
+ "created": "2026-12-04 01:29:28.603577",
+ "quick": false,
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "sklearn": "1.6.1",
+ "numpy": "2.4.6",
+ "scipy": "1.16.3",
+ "pandas": "2.2.3",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "n_train": 150,
+ "p": 500,
+ "k": 10,
+ "n_test": 1000,
+ "corrs": [
+  0.0,
+  0.5,
+  0.8
+ ],
+ "noises": [
+  0.5,
+  1.5,
+  3.0
+ ],
+ "n_splits": 20,
+ "B_subsamples": 30,
+ "eps": 0.02,
+ "gamma_grid": [
+  0,
+  0.5,
+  1,
+  2
+ ],
+ "l1_ratio_grid": [
+  0.2,
+  0.5,
+  0.8
+ ],
+ "cv_folds": 5,
+ "n_alphas": 30,
+ "weights_recomputed_inside_cv_folds": true,
+ "standardisation": "StandardScaler fitted on training split only; y centred by training mean",
+ "ablation_setting": {
+  "corr": 0.5,
+  "noise": 1.5
+ },
+ "ablation_splits": 15,
+ "tecator_openml_id": 505,
+ "n_noise_columns_real": 300,
+ "label_noise_real": 0.3,
+ "stable_lasso": "simplified: marginal-correlation weights on L1 only (not the authors' code)",
+ "l2_grid_for_L1_weighted_methods": "lambda2 = r * lambda1_max, r in {0, 0.001, 0.01, 0.1, 1}",
+ "true_coef": "first k coordinates, random sign x Uniform(1,2), fixed seed 999",
+ "tecator_original_features": 124,
+ "tecator_n": 240,
+ "tecator_total_features": 424,
+ "real_test_fraction": 0.3
+}

@@ -1,0 +1,7 @@
+Baseline,Mean_RMSE_Diff (neg=RW better),Wilcoxon_p_RMSE,Mean_F1_Diff (pos=RW better),Wilcoxon_p_F1
+Ridge,-1.6462,0.0,0.4497,0.0001
+Lasso,-0.0882,0.0037,0.1775,0.0
+ElasticNet,-0.203,0.0,0.2451,0.0
+AdaptiveLasso,0.0256,0.5217,-0.0525,0.1429
+AdaptiveENet,0.0256,0.5217,-0.0525,0.1429
+StableLasso,-0.1407,0.0001,0.2169,0.0
